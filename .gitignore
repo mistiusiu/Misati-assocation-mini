@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+.venv/
+jupyter_env/
+venv/
+.env/
+__pycache__/
+*.log
+*.sqlite
+*.db
+*.parquet
+loaded_data/
