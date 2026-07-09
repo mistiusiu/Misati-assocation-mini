@@ -1,4 +1,4 @@
-attrs==23.2.0
+attrs==26.1.0
 Automat==22.10.0
 Babel==2.18.0
 bcrypt==3.2.2
