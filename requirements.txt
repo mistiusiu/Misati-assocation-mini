@@ -38,7 +38,7 @@ Pygments==2.20.0
 PyGObject==3.56.3
 PyHamcrest==2.1.0
 PyJWT==2.13.0
-pyOpenSSL==23.3.0
+pyOpenSSL==26.3.0
 pyparsing==3.3.2
 pyrsistent==0.20.0
 pyserial==3.5
