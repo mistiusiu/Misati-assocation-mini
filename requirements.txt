@@ -23,7 +23,7 @@ Jinja2==3.1.6
 jsonpatch==1.33
 jsonpointer==2.4
 jsonschema==4.26.0
-launchpadlib==1.11.0
+launchpadlib==2.1.0
 lazr.restfulclient==0.14.6
 lazr.uri==1.0.8
 markdown-it-py==3.0.0
